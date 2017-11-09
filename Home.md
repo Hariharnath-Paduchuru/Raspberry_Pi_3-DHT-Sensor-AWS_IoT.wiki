@@ -92,14 +92,12 @@ git clone https://github.com/hariharnath/Raspberry\_Pi\_3-DHT-Sensor-AWS\_IoT
 **Step 2:**
 
 - Connecting Raspberry pi with DHT11 sensor. Make the connections as mentioned in the below pictures.
+![Types of DHT11 sensors](http://www.circuitbasics.com/wp-content/uploads/2015/12/DHT11-Pinout-for-three-pin-and-four-pin-types-2.jpg)
 
-                                            
-                                            ![Types of DHT11 sensors](http://www.circuitbasics.com/wp-content/uploads/2015/12/DHT11-Pinout-for-three-pin-and-four-pin-types-2.jpg)
-
-                                            ![3 pin type DHT Sensor connection](http://www.circuitbasics.com/wp-content/uploads/2015/12/How-to-Setup-the-DHT11-on-the-Raspberry-Pi-Three-pin-DHT11-Wiring-Diagram.png)
+![3 pin type DHT Sensor connection](http://www.circuitbasics.com/wp-content/uploads/2015/12/How-to-Setup-the-DHT11-on-the-Raspberry-Pi-Three-pin-DHT11-Wiring-Diagram.png)
 
 
-                                            ![4 pin type DHT Sensor Connection](http://www.circuitbasics.com/wp-content/uploads/2015/12/How-to-Setup-the-DHT11-on-the-Raspberry-Pi-Four-pin-DHT11-Wiring-Diagram.png)
+![4 pin type DHT Sensor Connection](http://www.circuitbasics.com/wp-content/uploads/2015/12/How-to-Setup-the-DHT11-on-the-Raspberry-Pi-Four-pin-DHT11-Wiring-Diagram.png)
 
 
 - Power up your raspberry pi, take a breadboard, dht11 sensor and some jumper wires. The resistor is a 10K Ohm pull up resistor connected between the Vcc and signal lines.
