@@ -1,3 +1,6 @@
+# Raspberry_Pi_3-DHT-Sensor-AWS_IoT
+Upload the Temperature and humidity values to AWS IoT Using Raspberry Pi 3
+
 **Project Overview**
 
 This Project will help you setup the Raspberry pi 3 with DHT Sensor and AWS IoT with MQTT protocol.
@@ -36,7 +39,7 @@ sudo apt-get install python3
 ```
 
 - Adafruit Python DHT Sensor Library
-  - Library for python to communicate with Raspberry pi gpio pins Tutorial for Adafruit&#39;s guide and library installation can be found [here](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-gpio)
+  - This is a python library for reading DHT series of temperature and humidity on raspberry pi. Reference code is available [here](https://github.com/adafruit/Adafruit_Python_DHT)
 
 ```sh
 
@@ -48,7 +51,6 @@ sudo apt-get install python-rpi.gpio
 
 ```
 
-  - This is a python library for reading DHT series of temperature and humidity on raspberry pi. For reference code is available [here](https://github.com/adafruit/Adafruit_Python_DHT)
 
 ```sh
 
@@ -133,13 +135,10 @@ sudo python testDHT11.py
 
 **Step 5:**
 
-1. Open the console in Raspberry pi
-
-   cd
-
-   Clone the git Repo
+1. Open the console in Raspberry pi, Clone the git Repo and run the code
 
 ```sh
+cd
 
 git clone https://github.com/hariharnath/Raspberry\_Pi\_3-DHT-Sensor-AWS\_IoT
 
